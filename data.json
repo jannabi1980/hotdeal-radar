@@ -1,18 +1,68 @@
 {
-  "updated_at": "2026-12-19 10:08",
+  "updated_at": "2026-12-19 15:20",
   "keywords": [
     "WearOS",
-    "쿠팡",
-    "다운",
+    "YSR",
+    "톡딜",
+    "자사몰",
+    "연말",
+    "패밀리세일",
     "네이버",
-    "프로",
-    "유니클로",
     "알리익스프레스",
     "정보",
-    "클리앙",
-    "할인코드"
+    "클리앙"
   ],
   "items": [
+    {
+      "title": "[WearOS] YSR091 Sun Map Watch face외 일시 무료",
+      "url": "https://www.clien.net/service/board/jirum/19310888",
+      "source": "클리앙",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": true,
+      "timestamp": 1797661200
+    },
+    {
+      "title": "[톡딜] 부산 해운대암소갈비집 순살 갈비탕 4팩 3.2kg (32,457원/무배)",
+      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573446&page=1",
+      "source": "딜바다",
+      "category": "상품권/기타",
+      "price_str": "32,457원",
+      "price_num": 32457,
+      "free_ship": true,
+      "timestamp": 1797660975
+    },
+    {
+      "title": "[자사몰] 필립스 연말 패밀리세일 73%~ (원~/무료)",
+      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573445&page=1",
+      "source": "딜바다",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": true,
+      "timestamp": 1797660825
+    },
+    {
+      "title": "[자사몰] 코엑스 아쿠아리움 입장권 (18,700원/무배)",
+      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573444&page=1",
+      "source": "딜바다",
+      "category": "상품권/기타",
+      "price_str": "18,700원",
+      "price_num": 18700,
+      "free_ship": true,
+      "timestamp": 1797660675
+    },
+    {
+      "title": "[공식몰] 라엘 패밀리 세일 최대 80%할인 제품 다양 (1,000원~/5만이상무료)",
+      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573443&page=1",
+      "source": "딜바다",
+      "category": "상품권/기타",
+      "price_str": "1,000원",
+      "price_num": 1000,
+      "free_ship": true,
+      "timestamp": 1797660525
+    },
     {
       "title": "[네이버] 동원 개성 왕만두 1.2kg 2봉 6종 택2 (14,150원/무료)",
       "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573442&page=1",
@@ -24,56 +74,6 @@
       "timestamp": 1797642255
     },
     {
-      "title": "무인양품 탄탄하게 받쳐주는 보아 슬리퍼 10,900원 (무료교환반품) / 저지크루넥 ...",
-      "url": "https://eomisae.co.kr/fs/216509096",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "10,900원",
-      "price_num": 10900,
-      "free_ship": true,
-      "timestamp": 1797641160
-    },
-    {
-      "title": "영국아마존 시티즌 복어 플루메",
-      "url": "https://eomisae.co.kr/fs/216671028",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1797640390
-    },
-    {
-      "title": "테슬라 플리스 후드 티셔츠 7,740원",
-      "url": "https://eomisae.co.kr/fs/216680490",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "7,740원",
-      "price_num": 7740,
-      "free_ship": false,
-      "timestamp": 1797640170
-    },
-    {
-      "title": "헬스헬퍼 맥스컷 프로 18캡슐 3,100원",
-      "url": "https://eomisae.co.kr/fs/216670135",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "3,100원",
-      "price_num": 3100,
-      "free_ship": false,
-      "timestamp": 1797639950
-    },
-    {
-      "title": "list_ad_link",
-      "url": "https://eomisae.co.kr/fs/210767265",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1797639510
-    },
-    {
       "title": "[토스] 오프라이스 한촌 사골 양지고기 설렁탕 500g x 5개 (12,900원/무료)",
       "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573441&page=1",
       "source": "딜바다",
@@ -82,86 +82,6 @@
       "price_num": 12900,
       "free_ship": true,
       "timestamp": 1797616003
-    },
-    {
-      "title": "더현대 RRL 리랜드, 빈센스 세일",
-      "url": "https://eomisae.co.kr/fs/216608130",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1797614138
-    },
-    {
-      "title": "디네댓 고어텍스 다운 23.9/퍼텍스 다운10.0/그라...",
-      "url": "https://eomisae.co.kr/fs/216627068",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1797613918
-    },
-    {
-      "title": "유니클로 jwa 윈드프루프 후리스 4발",
-      "url": "https://eomisae.co.kr/fs/216627728",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1797613698
-    },
-    {
-      "title": "유니클로 라이트 다운 볼륨 자켓 5.3만",
-      "url": "https://eomisae.co.kr/fs/216640938",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "53,000원",
-      "price_num": 53000,
-      "free_ship": false,
-      "timestamp": 1797613478
-    },
-    {
-      "title": "레이즈 더블 크런치 씨위드 감자칩 60g × 6개 6,9...",
-      "url": "https://eomisae.co.kr/fs/216541283",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1797613038
-    },
-    {
-      "title": "쿠팡 피지 모락셀라 냄새제거 세탁세제 코튼향, 2...",
-      "url": "https://eomisae.co.kr/fs/216633692",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1797612818
-    },
-    {
-      "title": "구운계란 30구 6280원 60구 10550원",
-      "url": "https://eomisae.co.kr/fs/216598611",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "6,280원",
-      "price_num": 6280,
-      "free_ship": false,
-      "timestamp": 1797612598
-    },
-    {
-      "title": "드로우핏 리퍼브 니트 1.1만, 코트 1.2만 등",
-      "url": "https://eomisae.co.kr/fs/216633219",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "11,000원",
-      "price_num": 11000,
-      "free_ship": false,
-      "timestamp": 1797611938
     },
     {
       "title": "[알리익스프레스]브랜드 특가전 & 알리s Pick 정보 안내 (클리앙 전용 할인코드,",
@@ -252,56 +172,6 @@
       "price_num": 766220,
       "free_ship": true,
       "timestamp": 1797595471
-    },
-    {
-      "title": "[KT쇼핑라운지] 깨끗한나라 3겹 프레스티지 호텔 화장지 22M 30롤 3팩 (20,130원/무료)",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573431&page=1",
-      "source": "딜바다",
-      "category": "상품권/기타",
-      "price_str": "20,130원",
-      "price_num": 20130,
-      "free_ship": true,
-      "timestamp": 1797595321
-    },
-    {
-      "title": "[기타] kt 엠모바일 알뜰 요금제 6개월 29만원 혜택 (0원/무료)",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573430&page=1",
-      "source": "딜바다",
-      "category": "전자/PC",
-      "price_str": "290,000원",
-      "price_num": 290000,
-      "free_ship": true,
-      "timestamp": 1797595171
-    },
-    {
-      "title": "[아빠새] 탑텐키즈 유아 플러피플리스 베스트 1.1만",
-      "url": "https://eomisae.co.kr/fs/216572624",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "11,000원",
-      "price_num": 11000,
-      "free_ship": false,
-      "timestamp": 1797594766
-    },
-    {
-      "title": "[쿠팡] LG PC모니터 27U421A (119,000원/무료)",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573429&page=1",
-      "source": "딜바다",
-      "category": "전자/PC",
-      "price_str": "119,000원",
-      "price_num": 119000,
-      "free_ship": true,
-      "timestamp": 1797572719
-    },
-    {
-      "title": "[KGM] 렉스턴 이름 맞추면 사은품 증정 이벤트",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573428&page=1",
-      "source": "딜바다",
-      "category": "상품권/기타",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1797572569
     },
     {
       "title": "(에픽 스토어) My Time at Sandrock 무료 (19일 새벽 1시까지)",
@@ -452,16 +322,6 @@
       "price_num": null,
       "free_ship": true,
       "timestamp": 1796745570
-    },
-    {
-      "title": "[스팀] RAILGRADE 90% 할인 3,200원",
-      "url": "https://www.clien.net/service/board/jirum/19304461",
-      "source": "클리앙",
-      "category": "전자/PC",
-      "price_str": "3,200원",
-      "price_num": 3200,
-      "free_ship": false,
-      "timestamp": 1796745480
     }
   ]
 }
