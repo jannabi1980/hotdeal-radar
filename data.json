@@ -1,18 +1,488 @@
 {
-  "updated_at": "2027-01-02 07:49",
+  "updated_at": "2027-01-02 12:16",
   "keywords": [
-    "지마켓",
-    "네이버",
     "에픽",
+    "지마켓",
+    "국내산",
+    "네이버",
     "WearOS",
-    "FHD",
-    "모니터",
-    "국내핫딜",
-    "스토어",
-    "새벽",
-    "게이밍"
+    "BEST",
+    "쿠팡",
+    "옥션",
+    "롯데온",
+    "FHD"
   ],
   "items": [
+    {
+      "title": "[G마켓] 아산맑은쌀 삼광미 특등급 10kg (33,200원/무료) 삼카 30,880원",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760111",
+      "source": "뽐뿌",
+      "category": "식품/생필품",
+      "price_str": "33,200원",
+      "price_num": 33200,
+      "free_ship": true,
+      "timestamp": 1798859706
+    },
+    {
+      "title": "오늘의 토스쇼핑 핫딜 BEST 10 (1월 2일)",
+      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%98%A4%EB%8A%98%EC%9D%98-%ED%86%A0%EC%8A%A4%EC%87%BC%ED%95%91-%ED%95%AB%EB%94%9C-best-10-1%EC%9B%94-2%EC%9D%BC-9707587 \"오늘의 토스쇼핑 핫딜 BEST 10 (1월 2일",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798859684
+    },
+    {
+      "title": "단일품종 국내산 찰흑미 1kg+1kg",
+      "url": "https://arca.live/b/hotdeal/194110272",
+      "source": "아카라이브",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798859624
+    },
+    {
+      "title": "오늘의 쿠팡 핫딜 BEST 10 (1월 2일)",
+      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%98%A4%EB%8A%98%EC%9D%98-%EC%BF%A0%ED%8C%A1-%ED%95%AB%EB%94%9C-best-10-1%EC%9B%94-2%EC%9D%BC-9707589 \"오늘의 쿠팡 핫딜 BEST 10 (1월 2일",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798859604
+    },
+    {
+      "title": "도브 뷰티너리싱 바디워시 1L 2개 + 샤워볼",
+      "url": "https://arca.live/b/hotdeal/194107157",
+      "source": "아카라이브",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798859554
+    },
+    {
+      "title": "오늘의 알리익스프레스 핫딜 BEST 10 (1월 2일)",
+      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%98%A4%EB%8A%98%EC%9D%98-%EC%95%8C%EB%A6%AC%EC%9D%B5%EC%8A%A4%ED%94%84%EB%A0%88%EC%8A%A4-%ED%95%AB%EB%94%9C-best-10-1%EC%9B%94-2%EC%9D%BC-9707585 \"오늘의 알리익스프레스 핫딜 BEST 10 (1월 2일",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798859524
+    },
+    {
+      "title": "클룹 애사비소다 신비복숭아 제로 탄산음료, 500ml, 24개",
+      "url": "https://arca.live/b/hotdeal/194101527",
+      "source": "아카라이브",
+      "category": "식품/생필품",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798859484
+    },
+    {
+      "title": "오늘의 G마켓 핫딜 BEST 10 (1월 2일)",
+      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%98%A4%EB%8A%98%EC%9D%98-g%EB%A7%88%EC%BC%93-%ED%95%AB%EB%94%9C-best-10-1%EC%9B%94-2%EC%9D%BC-9707586 \"오늘의 G마켓 핫딜 BEST 10 (1월 2일",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798859444
+    },
+    {
+      "title": "미닛메이드 레몬에이드 탄산음료, 355ml, 24개",
+      "url": "https://arca.live/b/hotdeal/194101449",
+      "source": "아카라이브",
+      "category": "식품/생필품",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798859414
+    },
+    {
+      "title": "01월02일 오늘 챙길 쿠폰·세일 모음｜무신사 오프라인 2차 앱 쿠폰 1만 원 할인",
+      "url": "https://etoland.co.kr/b/hotdeal/view/01%EC%9B%9402%EC%9D%BC-%EC%98%A4%EB%8A%98-%EC%B1%99%EA%B8%B8-%EC%BF%A0%ED%8F%B0%C2%B7%EC%84%B8%EC%9D%BC-%EB%AA%A8%EC%9D%8Cxff5c%EB%AC%B4%EC%8B%A0%EC%82%AC-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-2%EC%B0%A8-%EC%95%B1-%EC%BF%A0%ED%8F%B0-1%EB%A7%8C-%EC%9B%90-%ED%95%A0%EC%9D%B8-9707531 \"01월02일 오늘 챙길 쿠폰·세일 모음｜무신사 오프라인 2차 앱 쿠폰 1만 원 할인\"",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "10,000원",
+      "price_num": 10000,
+      "free_ship": false,
+      "timestamp": 1798859364
+    },
+    {
+      "title": "코카콜라 오리지널, 490ml, 24개",
+      "url": "https://arca.live/b/hotdeal/194101350",
+      "source": "아카라이브",
+      "category": "식품/생필품",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798859344
+    },
+    {
+      "title": "[옥션] 트렉스타/르까프/코몽트 외 최대96%할인 (9,670원/무료)",
+      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573663&page=1",
+      "source": "딜바다",
+      "category": "상품권/기타",
+      "price_str": "9,670원",
+      "price_num": 9670,
+      "free_ship": true,
+      "timestamp": 1798859314
+    },
+    {
+      "title": "구글포인트 1월 5일까지 무조건 교환하세요 (0원/무료)",
+      "url": "https://arca.live/b/hotdeal/194107091",
+      "source": "아카라이브",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": true,
+      "timestamp": 1798859274
+    },
+    {
+      "title": "[롯데온] 콜게이트 캐비티 프로텍션 고불소치약 쿨민트 175G 6개 (21,070원/무료)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760110",
+      "source": "뽐뿌",
+      "category": "식품/생필품",
+      "price_str": "21,070원",
+      "price_num": 21070,
+      "free_ship": true,
+      "timestamp": 1798859269
+    },
+    {
+      "title": "유니온페이 알리페이/위챗 등록하여 사용시 3% 수수료 면제 연장 (0원/무료)",
+      "url": "https://arca.live/b/hotdeal/194101360",
+      "source": "아카라이브",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": true,
+      "timestamp": 1798859204
+    },
+    {
+      "title": "[CJ온스타일] [특별기획패키지/2박/조식] 카시아속초 스위트 (599,000원/무료)",
+      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573662&page=1",
+      "source": "딜바다",
+      "category": "상품권/기타",
+      "price_str": "599,000원",
+      "price_num": 599000,
+      "free_ship": true,
+      "timestamp": 1798859164
+    },
+    {
+      "title": "[옥션] 2026년산 수향미 (특등급) 10kg (38,600원/무료)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760109",
+      "source": "뽐뿌",
+      "category": "상품권/기타",
+      "price_str": "38,600원",
+      "price_num": 38600,
+      "free_ship": true,
+      "timestamp": 1798859060
+    },
+    {
+      "title": "선착순특가) DrHaar 5L 대용량 듀얼 초음파 미스트 저소음 무드등 가습기, GO-2450V1, 1개",
+      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-dr39haar-5l-%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%93%80%EC%96%BC-%EC%B4%88%EC%9D%8C%ED%8C%8C-%EB%AF%B8%EC%8A%A4%ED%8A%B8-%EC%A0%80%EC%86%8C%EC%9D%8C-%EB%AC%B4%EB%93%9C%EB%93%B1-%EA%B0%80%EC%8A%B5%EA%B8%B0-go-2450v1-1%EA%B0%9C-9706980 \"선착순특가",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798858884
+    },
+    {
+      "title": "[옥션] 고기듬뿍 우거지 감자탕 5kg + 라면사리 (17,600원/무료)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760108",
+      "source": "뽐뿌",
+      "category": "식품/생필품",
+      "price_str": "17,600원",
+      "price_num": 17600,
+      "free_ship": true,
+      "timestamp": 1798858869
+    },
+    {
+      "title": "13(일괄 3만원대 + 무료배송) 인기 남성 8종 러닝화",
+      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%9D%BC%EA%B4%84-3%EB%A7%8C%EC%9B%90%EB%8C%80-43-%EB%AC%B4%EB%A3%8C%EB%B0%B0%EC%86%A1-%EC%9D%B8%EA%B8%B0-%EB%82%A8%EC%84%B1-8%EC%A2%85-%EB%9F%AC%EB%8B%9D%ED%99%94-9706427 \"(일괄 3만원대 + 무료배송",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "30,000원",
+      "price_num": 30000,
+      "free_ship": true,
+      "timestamp": 1798858804
+    },
+    {
+      "title": "[롯데온] 대천김 들기름 캔김 30g 5캔 (15,590원/무료)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760107",
+      "source": "뽐뿌",
+      "category": "상품권/기타",
+      "price_str": "15,590원",
+      "price_num": 15590,
+      "free_ship": true,
+      "timestamp": 1798858659
+    },
+    {
+      "title": "에스콰이아 월첫세일 초특가 만원대~ 남녀 가방/벨트/부츠/운동화/구두 외 무배 (최대47%쿠폰)",
+      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%97%90%EC%8A%A4%EC%BD%B0%EC%9D%B4%EC%95%84-%EC%9B%94%EC%B2%AB%EC%84%B8%EC%9D%BC-%EC%B4%88%ED%8A%B9%EA%B0%80-%EB%A7%8C%EC%9B%90%EB%8C%80-%EB%82%A8%EB%85%80-%EA%B0%80%EB%B0%A9%EB%B2%A8%ED%8A%B8%EB%B6%80%EC%B8%A0%EC%9A%B4%EB%8F%99%ED%99%94%EA%B5%AC%EB%91%90-%EC%99%B8-%EB%AC%B4%EB%B0%B0-%EC%B5%9C%EB%8C%8047%EC%BF%A0%ED%8F%B0-9706140 \"에스콰이아 월첫세일 초특가 만원대~ 남녀 가방/벨트/부츠/운동화/구두 외 무배 (최대47%쿠폰",
+      "source": "이토랜드",
+      "category": "패션/의류",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": true,
+      "timestamp": 1798858644
+    },
+    {
+      "title": "16(신선집중) 부드럽고 달콤한 고구마 호박고구마 꿀고구마 5kg(특상중혼합)",
+      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%8B%A0%EC%84%A0%EC%A7%91%EC%A4%91-%EB%B6%80%EB%93%9C%EB%9F%BD%EA%B3%A0-%EB%8B%AC%EC%BD%A4%ED%95%9C-%EA%B3%A0%EA%B5%AC%EB%A7%88-%ED%98%B8%EB%B0%95%EA%B3%A0%EA%B5%AC%EB%A7%88-%EA%BF%80%EA%B3%A0%EA%B5%AC%EB%A7%88-5kg%ED%8A%B9%EC%83%81%EC%A4%91%ED%98%BC%ED%95%A9-9706149 \"(신선집중",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798858564
+    },
+    {
+      "title": "17(새해맞이 초특가) 테리파머 호텔수건 고중량 200g 10장 수건세트 수건 타월 타올 호텔타올 세면타올",
+      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%83%88%ED%95%B4%EB%A7%9E%EC%9D%B4-%EC%B4%88%ED%8A%B9%EA%B0%80-%ED%85%8C%EB%A6%AC%ED%8C%8C%EB%A8%B8-%ED%98%B8%ED%85%94%EC%88%98%EA%B1%B4-%EA%B3%A0%EC%A4%91%EB%9F%89-200g-10%EC%9E%A5-%EC%88%98%EA%B1%B4%EC%84%B8%ED%8A%B8-%EC%88%98%EA%B1%B4-%ED%83%80%EC%9B%94-%ED%83%80%EC%98%AC-%ED%98%B8%ED%85%94%ED%83%80%EC%98%AC-%EC%84%B8%EB%A9%B4%ED%83%80%EC%98%AC-9706145 \"(새해맞이 초특가",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798858484
+    },
+    {
+      "title": "HUWA 극세사 수면 긴팔 잠옷 세트 15,130원",
+      "url": "https://eomisae.co.kr/fs/218507749",
+      "source": "어미새",
+      "category": "패션/의류",
+      "price_str": "15,130원",
+      "price_num": 15130,
+      "free_ship": false,
+      "timestamp": 1798858444
+    },
+    {
+      "title": "소노벨 천안 액티비티 or 올인클루시브 3인 또는 4인PKG 조식2인PKG (최대 3월투숙까지)",
+      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%86%8C%EB%85%B8%EB%B2%A8-%EC%B2%9C%EC%95%88-%EC%95%A1%ED%8B%B0%EB%B9%84%ED%8B%B0-or-%EC%98%AC%EC%9D%B8%ED%81%B4%EB%A3%A8%EC%8B%9C%EB%B8%8C-3%EC%9D%B8-%EB%98%90%EB%8A%94-4%EC%9D%B8pkg-%EC%A1%B0%EC%8B%9D2%EC%9D%B8pkg-%EC%B5%9C%EB%8C%80-3%EC%9B%94%ED%88%AC%EC%88%99%EA%B9%8C%EC%A7%80-9706126 \"소노벨 천안 액티비티 or 올인클루시브 3인 또는 4인PKG 조식2인PKG (최대 3월투숙까지",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798858404
+    },
+    {
+      "title": "DOXX 인산철 고속충전 보조배터리 1만/2만mAh",
+      "url": "https://etoland.co.kr/b/hotdeal/view/doxx-%EC%9D%B8%EC%82%B0%EC%B2%A0-%EA%B3%A0%EC%86%8D%EC%B6%A9%EC%A0%84-%EB%B3%B4%EC%A1%B0%EB%B0%B0%ED%84%B0%EB%A6%AC-1%EB%A7%8C2%EB%A7%8Cmah-9705932 \"DOXX 인산철 고속충전 보조배터리 1만/2만mAh\"",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "10,000원",
+      "price_num": 10000,
+      "free_ship": false,
+      "timestamp": 1798858324
+    },
+    {
+      "title": "Antec Ultra 360 ARGB BLACK 수냉 쿨러",
+      "url": "https://etoland.co.kr/b/hotdeal/view/antec-ultra-360-argb-black-%EC%88%98%EB%83%89-%EC%BF%A8%EB%9F%AC-9705573 \"Antec Ultra 360 ARGB BLACK 수냉 쿨러\"",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798858244
+    },
+    {
+      "title": "언더아머 UA Tech 숏 팬츠 11,200원",
+      "url": "https://eomisae.co.kr/fs/218458532",
+      "source": "어미새",
+      "category": "패션/의류",
+      "price_str": "11,200원",
+      "price_num": 11200,
+      "free_ship": false,
+      "timestamp": 1798858224
+    },
+    {
+      "title": "[롯데온] 밀키스 제로 250ml 30캔 (12,920원/무료배송)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760106",
+      "source": "뽐뿌",
+      "category": "상품권/기타",
+      "price_str": "12,920원",
+      "price_num": 12920,
+      "free_ship": true,
+      "timestamp": 1798858218
+    },
+    {
+      "title": "26(+20%+7%쿠폰)토니모리 27년 첫세일 양손가득 BEST AWARDS 특가 UP TO 83%",
+      "url": "https://etoland.co.kr/b/hotdeal/view/4320437%EC%BF%A0%ED%8F%B0%ED%86%A0%EB%8B%88%EB%AA%A8%EB%A6%AC-27%EB%85%84-%EC%B2%AB%EC%84%B8%EC%9D%BC-%EC%96%91%EC%86%90%EA%B0%80%EB%93%9D-best-awards-%ED%8A%B9%EA%B0%80-up-to-83-9706128 \"(+20%+7%쿠폰",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798858164
+    },
+    {
+      "title": "N+단독기획 연세두유 무가당 두유 190ml 오리지널 24팩 + 검은콩 24팩 (총 48팩)",
+      "url": "https://etoland.co.kr/b/hotdeal/view/n43%EB%8B%A8%EB%8F%85%EA%B8%B0%ED%9A%8D-%EC%97%B0%EC%84%B8%EB%91%90%EC%9C%A0-%EB%AC%B4%EA%B0%80%EB%8B%B9-%EB%91%90%EC%9C%A0-190ml-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-24%ED%8C%A9-43-%EA%B2%80%EC%9D%80%EC%BD%A9-24%ED%8C%A9-%EC%B4%9D-48%ED%8C%A9-9705627 \"N+단독기획 연세두유 무가당 두유 190ml 오리지널 24팩 + 검은콩 24팩 (총 48팩",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798858084
+    },
+    {
+      "title": "[롯데온] 오리온 고래밥 초코송이 미쯔 초코칩 미니 32팩 (14,420원/무료)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760105",
+      "source": "뽐뿌",
+      "category": "상품권/기타",
+      "price_str": "14,420원",
+      "price_num": 14420,
+      "free_ship": true,
+      "timestamp": 1798858031
+    },
+    {
+      "title": "포포몰 리바이스 프리미엄 501 루즈 7만원대",
+      "url": "https://eomisae.co.kr/fs/218536121",
+      "source": "어미새",
+      "category": "패션/의류",
+      "price_str": "70,000원",
+      "price_num": 70000,
+      "free_ship": false,
+      "timestamp": 1798858004
+    },
+    {
+      "title": "니베아 맨 프레시 킥 쉐이빙 폼 면도크림 200ml, 3개",
+      "url": "https://etoland.co.kr/b/hotdeal/view/%EB%8B%88%EB%B2%A0%EC%95%84-%EB%A7%A8-%ED%94%84%EB%A0%88%EC%8B%9C-%ED%82%A5-%EC%89%90%EC%9D%B4%EB%B9%99-%ED%8F%BC-%EB%A9%B4%EB%8F%84%ED%81%AC%EB%A6%BC-200ml-3%EA%B0%9C-9705633 \"니베아 맨 프레시 킥 쉐이빙 폼 면도크림 200ml, 3개\"",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798858004
+    },
+    {
+      "title": "테리파머 고중량 200g 5장 30수 호텔수건 스트라이프 수건 세트 코마사 타월 타올",
+      "url": "https://etoland.co.kr/b/hotdeal/view/%ED%85%8C%EB%A6%AC%ED%8C%8C%EB%A8%B8-%EA%B3%A0%EC%A4%91%EB%9F%89-200g-5%EC%9E%A5-30%EC%88%98-%ED%98%B8%ED%85%94%EC%88%98%EA%B1%B4-%EC%8A%A4%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%94%84-%EC%88%98%EA%B1%B4-%EC%84%B8%ED%8A%B8-%EC%BD%94%EB%A7%88%EC%82%AC-%ED%83%80%EC%9B%94-%ED%83%80%EC%98%AC-9705631 \"테리파머 고중량 200g 5장 30수 호텔수건 스트라이프 수건 세트 코마사 타월 타올\"",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798857924
+    },
+    {
+      "title": "기가배시 (GigaBash) : 괴수 몬스터 대난투 (무료 게임)",
+      "url": "https://etoland.co.kr/b/hotdeal/view/%EA%B8%B0%EA%B0%80%EB%B0%B0%EC%8B%9C-gigabash-%EA%B4%B4%EC%88%98-%EB%AA%AC%EC%8A%A4%ED%84%B0-%EB%8C%80%EB%82%9C%ED%88%AC-%EB%AC%B4%EB%A3%8C-%EA%B2%8C%EC%9E%84-9707098 \"기가배시 (GigaBash",
+      "source": "이토랜드",
+      "category": "상품권/기타",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": true,
+      "timestamp": 1798857844
+    },
+    {
+      "title": "[네이버] 예일키즈 27SS 립스탑 스트링 백팩 (52,110원/무료)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760104",
+      "source": "뽐뿌",
+      "category": "상품권/기타",
+      "price_str": "52,110원",
+      "price_num": 52110,
+      "free_ship": true,
+      "timestamp": 1798857799
+    },
+    {
+      "title": "[G마켓] 국내산 전라도 봄동 겉절이 2kg (11,180원/무료)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760103",
+      "source": "뽐뿌",
+      "category": "상품권/기타",
+      "price_str": "11,180원",
+      "price_num": 11180,
+      "free_ship": true,
+      "timestamp": 1798857779
+    },
+    {
+      "title": "라이언 터치 무드등 6,900원 (조건부무배)",
+      "url": "https://eomisae.co.kr/fs/218456978",
+      "source": "어미새",
+      "category": "패션/의류",
+      "price_str": "6,900원",
+      "price_num": 6900,
+      "free_ship": true,
+      "timestamp": 1798857674
+    },
+    {
+      "title": "[롯데온] 나이키 애슬레틱스 남성 프렌치 테리 쇼츠 (21,320원/무료)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760102",
+      "source": "뽐뿌",
+      "category": "패션/의류",
+      "price_str": "21,320원",
+      "price_num": 21320,
+      "free_ship": true,
+      "timestamp": 1798857264
+    },
+    {
+      "title": "list_ad_link",
+      "url": "https://eomisae.co.kr/fs/213865174",
+      "source": "어미새",
+      "category": "패션/의류",
+      "price_str": "",
+      "price_num": null,
+      "free_ship": false,
+      "timestamp": 1798856794
+    },
+    {
+      "title": "[옥션] 제주 고당도 효돈감귤 (월첫특가) 로얄과 10kg (13,480원/무배)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760101",
+      "source": "뽐뿌",
+      "category": "식품/생필품",
+      "price_str": "13,480원",
+      "price_num": 13480,
+      "free_ship": true,
+      "timestamp": 1798856536
+    },
+    {
+      "title": "[자사몰] 아메리칸솔루션 그랜드마스터 카사벤토 6kg 2봉 (29,070원/무료)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760100",
+      "source": "뽐뿌",
+      "category": "상품권/기타",
+      "price_str": "29,070원",
+      "price_num": 29070,
+      "free_ship": true,
+      "timestamp": 1798856079
+    },
+    {
+      "title": "[네이버] 칼집 통 갈매기살 500g+500g 총 1kg (13,900원/무료)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760099",
+      "source": "뽐뿌",
+      "category": "상품권/기타",
+      "price_str": "13,900원",
+      "price_num": 13900,
+      "free_ship": true,
+      "timestamp": 1798855822
+    },
+    {
+      "title": "[옥션] 국내산 냉장 한돈 갈비찜용 1kg+1kg (21,250원/무료)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760098",
+      "source": "뽐뿌",
+      "category": "상품권/기타",
+      "price_str": "21,250원",
+      "price_num": 21250,
+      "free_ship": true,
+      "timestamp": 1798855695
+    },
+    {
+      "title": "[지오다노] 기모 테리 조거 트레이닝 팬츠 (16,973원/무료)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760097",
+      "source": "뽐뿌",
+      "category": "패션/의류",
+      "price_str": "16,973원",
+      "price_num": 16973,
+      "free_ship": true,
+      "timestamp": 1798855550
+    },
     {
       "title": "[WearOS] Vortex-Pro Hybrid Watch Face 일시 무료",
       "url": "https://www.clien.net/service/board/jirum/19318639",
@@ -54,16 +524,6 @@
       "timestamp": 1798843447
     },
     {
-      "title": "마니커 케이준 치킨텐더 1kg+1kg (16,900원/무료)",
-      "url": "https://arca.live/b/hotdeal/194035268",
-      "source": "아카라이브",
-      "category": "식품/생필품",
-      "price_str": "16,900원",
-      "price_num": 16900,
-      "free_ship": true,
-      "timestamp": 1798843377
-    },
-    {
       "title": "2027-01-02 일일적립, 클릭 17원",
       "url": "https://etoland.co.kr/b/hotdeal/view/2027-01-02-%EC%9D%BC%EC%9D%BC%EC%A0%81%EB%A6%BD-%ED%81%B4%EB%A6%AD-17%EC%9B%90-9706951 \"2027-01-02 일일적립, 클릭 17원\"",
       "source": "이토랜드",
@@ -74,16 +534,6 @@
       "timestamp": 1798843327
     },
     {
-      "title": "립톤 복숭아 아이스티 제로 355mL × 24캔 (10,000원/무료)",
-      "url": "https://arca.live/b/hotdeal/194041542",
-      "source": "아카라이브",
-      "category": "상품권/기타",
-      "price_str": "10,000원",
-      "price_num": 10000,
-      "free_ship": true,
-      "timestamp": 1798843307
-    },
-    {
       "title": "구글 AI 프로",
       "url": "https://etoland.co.kr/b/hotdeal/view/%EA%B5%AC%EA%B8%80-ai-%ED%94%84%EB%A1%9C-9705554 \"구글 AI 프로\"",
       "source": "이토랜드",
@@ -92,16 +542,6 @@
       "price_num": null,
       "free_ship": false,
       "timestamp": 1798842767
-    },
-    {
-      "title": "[70%~] 자라 셔츠 곡괭이 15종 / 옥스퍼드·시어서커 9,900원, 체크 긴팔 셔츠 17,...",
-      "url": "https://eomisae.co.kr/fs/218450289",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "9,900원",
-      "price_num": 9900,
-      "free_ship": false,
-      "timestamp": 1798842407
     },
     {
       "title": "Great 포터블 스크린",
@@ -124,56 +564,6 @@
       "timestamp": 1798842207
     },
     {
-      "title": "자바나스 덕다운 푸퍼 44,900원 , 헤비 스웻 팬츠 9,900원, 익스트림 후디 13,900원",
-      "url": "https://eomisae.co.kr/fs/218512669",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "44,900원",
-      "price_num": 44900,
-      "free_ship": false,
-      "timestamp": 1798842187
-    },
-    {
-      "title": "하림ㅣ용가리치킨 1kg 2봉 + 웰핫도그스위트 70g",
-      "url": "https://etoland.co.kr/b/hotdeal/view/%ED%95%98%EB%A6%BC%E3%85%A3%EC%9A%A9%EA%B0%80%EB%A6%AC%EC%B9%98%ED%82%A8-1kg-2%EB%B4%89-43-%EC%9B%B0%ED%95%AB%EB%8F%84%EA%B7%B8%EC%8A%A4%EC%9C%84%ED%8A%B8-70g-9705103 \"하림ㅣ용가리치킨 1kg 2봉 + 웰핫도그스위트 70g\"",
-      "source": "이토랜드",
-      "category": "식품/생필품",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798842047
-    },
-    {
-      "title": "아크테릭스 토륨 후디 THORIUM HOODY /",
-      "url": "https://eomisae.co.kr/fs/218487125",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798841967
-    },
-    {
-      "title": "본 민물양념장어 452g 1팩 (총4개입), 1세트",
-      "url": "https://etoland.co.kr/b/hotdeal/view/%EB%B3%B8-%EB%AF%BC%EB%AC%BC%EC%96%91%EB%85%90%EC%9E%A5%EC%96%B4-452g-1%ED%8C%A9-%EC%B4%9D4%EA%B0%9C%EC%9E%85-1%EC%84%B8%ED%8A%B8-9705206 \"본 민물양념장어 452g 1팩 (총4개입",
-      "source": "이토랜드",
-      "category": "상품권/기타",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798841967
-    },
-    {
-      "title": "25(한정초특가) 껍질째먹는 꿀 세척사과 5kg 초고당도 부사사과",
-      "url": "https://etoland.co.kr/b/hotdeal/view/%ED%95%9C%EC%A0%95%EC%B4%88%ED%8A%B9%EA%B0%80-%EA%BB%8D%EC%A7%88%EC%A7%B8%EB%A8%B9%EB%8A%94-%EA%BF%80-%EC%84%B8%EC%B2%99%EC%82%AC%EA%B3%BC-5kg-%EC%B4%88%EA%B3%A0%EB%8B%B9%EB%8F%84-%EB%B6%80%EC%82%AC%EC%82%AC%EA%B3%BC-9705096 \"(한정초특가",
-      "source": "이토랜드",
-      "category": "상품권/기타",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798841887
-    },
-    {
       "title": "프리미엄 두툼한 삼겹살 구이용 500g x 6팩 (총 3kg)",
       "url": "https://etoland.co.kr/b/hotdeal/view/%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EB%91%90%ED%88%BC%ED%95%9C-%EC%82%BC%EA%B2%B9%EC%82%B4-%EA%B5%AC%EC%9D%B4%EC%9A%A9-500g-x-6%ED%8C%A9-%EC%B4%9D-3kg-9705754 \"프리미엄 두툼한 삼겹살 구이용 500g x 6팩 (총 3kg",
       "source": "이토랜드",
@@ -182,16 +572,6 @@
       "price_num": null,
       "free_ship": false,
       "timestamp": 1798841807
-    },
-    {
-      "title": "27(12%결제할인)락토핏 골드 140포 1통+골드30포 증정(170일분)/All New 리뉴얼 보장균수 40억CFU",
-      "url": "https://etoland.co.kr/b/hotdeal/view/12%EA%B2%B0%EC%A0%9C%ED%95%A0%EC%9D%B8%EB%9D%BD%ED%86%A0%ED%95%8F-%EA%B3%A8%EB%93%9C-140%ED%8F%AC-1%ED%86%B543%EA%B3%A8%EB%93%9C30%ED%8F%AC-%EC%A6%9D%EC%A0%95170%EC%9D%BC%EB%B6%84all-new-%EB%A6%AC%EB%89%B4%EC%96%BC-%EB%B3%B4%EC%9E%A5%EA%B7%A0%EC%88%98-40%EC%96%B5cfu-9705110 \"(12%결제할인",
-      "source": "이토랜드",
-      "category": "상품권/기타",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798841727
     },
     {
       "title": "주연테크 24인치 FHD 144Hz 게이밍 모니터",
@@ -224,16 +604,6 @@
       "timestamp": 1798841417
     },
     {
-      "title": "list_ad_link",
-      "url": "https://eomisae.co.kr/fs/208942821",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798840757
-    },
-    {
       "title": "NoticeAviso de cambio de entidad operadora y actualización de términos Bot",
       "url": "https://arca.live/b/hotdeal/194073114",
       "source": "아카라이브",
@@ -242,26 +612,6 @@
       "price_num": null,
       "free_ship": false,
       "timestamp": 1798823688
-    },
-    {
-      "title": "국내핫딜 > [네이버]삼성 DVM-H 가정용 무풍 시스템 에어컨 3실 단배관 (4,539,000원/무료)",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573653",
-      "source": "딜바다",
-      "category": "상품권/기타",
-      "price_str": "4,539,000원",
-      "price_num": 4539000,
-      "free_ship": true,
-      "timestamp": 1798823388
-    },
-    {
-      "title": "컬쳐랜드 모바일 문화상품권 5만원권",
-      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%BB%AC%EC%B3%90%EB%9E%9C%EB%93%9C-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EB%AC%B8%ED%99%94%EC%83%81%ED%92%88%EA%B6%8C-5%EB%A7%8C%EC%9B%90%EA%B6%8C-9704976 \"컬쳐랜드 모바일 문화상품권 5만원권\"",
-      "source": "이토랜드",
-      "category": "전자/PC",
-      "price_str": "50,000원",
-      "price_num": 50000,
-      "free_ship": false,
-      "timestamp": 1798823128
     },
     {
       "title": "[지마켓] 국내산 한돈 뒷고기 500g 4팩 (16,440원/무배)",
@@ -274,26 +624,6 @@
       "timestamp": 1798823088
     },
     {
-      "title": "롯데웰푸드 등심통돈까스 (냉동), 300g, 4개",
-      "url": "https://etoland.co.kr/b/hotdeal/view/%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C-%EB%93%B1%EC%8B%AC%ED%86%B5%EB%8F%88%EA%B9%8C%EC%8A%A4-%EB%83%89%EB%8F%99-300g-4%EA%B0%9C-9704958 \"롯데웰푸드 등심통돈까스 (냉동",
-      "source": "이토랜드",
-      "category": "상품권/기타",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798823048
-    },
-    {
-      "title": "AULA 독거미 F108pro 3모드 기계식키보드 블루투스 세이야축 화이트 블랙 8000mah",
-      "url": "https://etoland.co.kr/b/hotdeal/view/aula-%EB%8F%85%EA%B1%B0%EB%AF%B8-f108pro-3%EB%AA%A8%EB%93%9C-%EA%B8%B0%EA%B3%84%EC%8B%9D%ED%82%A4%EB%B3%B4%EB%93%9C-%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4-%EC%84%B8%EC%9D%B4%EC%95%BC%EC%B6%95-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%B8%94%EB%9E%99-8000mah-9704972 \"AULA 독거미 F108pro 3모드 기계식키보드 블루투스 세이야축 화이트 블랙 8000mah\"",
-      "source": "이토랜드",
-      "category": "전자/PC",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798822968
-    },
-    {
       "title": "[토스]국내산 100% 돼지고기 소소락시대 국내산 순살 돈까스 130g 10장 12,900원 무료배송",
       "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573659&page=1",
       "source": "딜바다",
@@ -302,16 +632,6 @@
       "price_num": 12900,
       "free_ship": true,
       "timestamp": 1798822938
-    },
-    {
-      "title": "오뚜기 토마토 케챂, 300g, 2개",
-      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%98%A4%EB%9A%9C%EA%B8%B0-%ED%86%A0%EB%A7%88%ED%86%A0-%EC%BC%80%EC%B1%82-300g-2%EA%B0%9C-9704954 \"오뚜기 토마토 케챂, 300g, 2개\"",
-      "source": "이토랜드",
-      "category": "상품권/기타",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798822808
     },
     {
       "title": "[네이버] 마그도스 코셔 마그네슘 400mg 고함량 30정 (3,660원/무료)",
@@ -324,56 +644,6 @@
       "timestamp": 1798822788
     },
     {
-      "title": "로보락 Qrevo L Pro 로봇청소기",
-      "url": "https://etoland.co.kr/b/hotdeal/view/%EB%A1%9C%EB%B3%B4%EB%9D%BD-qrevo-l-pro-%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0-9705297 \"로보락 Qrevo L Pro 로봇청소기\"",
-      "source": "이토랜드",
-      "category": "전자/PC",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798822648
-    },
-    {
-      "title": "찹찹이 깻잎 국내 산지 직배송 중간 유통없이 합리적인 가격, 500g, 1개",
-      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%B0%B9%EC%B0%B9%EC%9D%B4-%EA%B9%BB%EC%9E%8E-%EA%B5%AD%EB%82%B4-%EC%82%B0%EC%A7%80-%EC%A7%81%EB%B0%B0%EC%86%A1-%EC%A4%91%EA%B0%84-%EC%9C%A0%ED%86%B5%EC%97%86%EC%9D%B4-%ED%95%A9%EB%A6%AC%EC%A0%81%EC%9D%B8-%EA%B0%80%EA%B2%A9-500g-1%EA%B0%9C-9705202 \"찹찹이 깻잎 국내 산지 직배송 중간 유통없이 합리적인 가격, 500g, 1개\"",
-      "source": "이토랜드",
-      "category": "상품권/기타",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798822488
-    },
-    {
-      "title": "오뚜기 스위트콘, 340g, 3개",
-      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%8A%A4%EC%9C%84%ED%8A%B8%EC%BD%98-340g-3%EA%B0%9C-9704986 \"오뚜기 스위트콘, 340g, 3개\"",
-      "source": "이토랜드",
-      "category": "상품권/기타",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798822408
-    },
-    {
-      "title": "[비즈인]알뜰요금제 평생 11GB+일2GB+3Mbps+밀리의서재(19,000원/무료)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760081",
-      "source": "뽐뿌",
-      "category": "전자/PC",
-      "price_str": "19,000원",
-      "price_num": 19000,
-      "free_ship": true,
-      "timestamp": 1798822298
-    },
-    {
-      "title": "사미헌 갈비탕 1kg 5팩 (총 5kg)",
-      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%82%AC%EB%AF%B8%ED%97%8C-%EA%B0%88%EB%B9%84%ED%83%95-1kg-5%ED%8C%A9-%EC%B4%9D-5kg-9705090 \"사미헌 갈비탕 1kg 5팩 (총 5kg",
-      "source": "이토랜드",
-      "category": "상품권/기타",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798822248
-    },
-    {
       "title": "쌤소나이트 레드 ORTEUN 백팩",
       "url": "https://etoland.co.kr/b/hotdeal/view/%EC%8C%A4%EC%86%8C%EB%82%98%EC%9D%B4%ED%8A%B8-%EB%A0%88%EB%93%9C-orteun-%EB%B0%B1%ED%8C%A9-9705749 \"쌤소나이트 레드 ORTEUN 백팩\"",
       "source": "이토랜드",
@@ -382,36 +652,6 @@
       "price_num": null,
       "free_ship": false,
       "timestamp": 1798822168
-    },
-    {
-      "title": "노블코리안 등산조끼 단체조끼 아웃도어 빅사이즈 작업복 안전복 근무복조끼",
-      "url": "https://etoland.co.kr/b/hotdeal/view/%EB%85%B8%EB%B8%94%EC%BD%94%EB%A6%AC%EC%95%88-%EB%93%B1%EC%82%B0%EC%A1%B0%EB%81%BC-%EB%8B%A8%EC%B2%B4%EC%A1%B0%EB%81%BC-%EC%95%84%EC%9B%83%EB%8F%84%EC%96%B4-%EB%B9%85%EC%82%AC%EC%9D%B4%EC%A6%88-%EC%9E%91%EC%97%85%EB%B3%B5-%EC%95%88%EC%A0%84%EB%B3%B5-%EA%B7%BC%EB%AC%B4%EB%B3%B5%EC%A1%B0%EB%81%BC-9705301 \"노블코리안 등산조끼 단체조끼 아웃도어 빅사이즈 작업복 안전복 근무복조끼\"",
-      "source": "이토랜드",
-      "category": "상품권/기타",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798822008
-    },
-    {
-      "title": "삼양 짜르르 우지 짜장라면 140g 4입 2개+불닭볶음면 2개",
-      "url": "https://etoland.co.kr/b/hotdeal/view/%EC%82%BC%EC%96%91-%EC%A7%9C%EB%A5%B4%EB%A5%B4-%EC%9A%B0%EC%A7%80-%EC%A7%9C%EC%9E%A5%EB%9D%BC%EB%A9%B4-140g-4%EC%9E%85-2%EA%B0%9C43%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%EB%A9%B4-2%EA%B0%9C-9704983 \"삼양 짜르르 우지 짜장라면 140g 4입 2개+불닭볶음면 2개\"",
-      "source": "이토랜드",
-      "category": "식품/생필품",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798821928
-    },
-    {
-      "title": "마니커 케이준치킨텐더 1kg+1kg",
-      "url": "https://etoland.co.kr/b/hotdeal/view/%EB%A7%88%EB%8B%88%EC%BB%A4-%EC%BC%80%EC%9D%B4%EC%A4%80%EC%B9%98%ED%82%A8%ED%85%90%EB%8D%94-1kg431kg-9705091 \"마니커 케이준치킨텐더 1kg+1kg\"",
-      "source": "이토랜드",
-      "category": "식품/생필품",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798821768
     },
     {
       "title": "메가마트) 호주산 냉장 소 찜갈비 100g 1,990원",
@@ -484,156 +724,6 @@
       "timestamp": 1798820058
     },
     {
-      "title": "국내배송 웨어하우스 4601 포켓 반팔티 8.5만원 무배",
-      "url": "https://eomisae.co.kr/fs/218544842",
-      "source": "어미새",
-      "category": "패션/의류",
-      "price_str": "85,000원",
-      "price_num": 85000,
-      "free_ship": true,
-      "timestamp": 1798819838
-    },
-    {
-      "title": "[G마켓]쏘굿 위트빅스 아몬드 우유 1L X 3,키링증정포함 (9,270원/무료)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760079",
-      "source": "뽐뿌",
-      "category": "식품/생필품",
-      "price_str": "9,270원",
-      "price_num": 9270,
-      "free_ship": true,
-      "timestamp": 1798819064
-    },
-    {
-      "title": "[아이즈모바일] 통화 350분, 데이터 15GB(월3,300원/평생)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760078",
-      "source": "뽐뿌",
-      "category": "전자/PC",
-      "price_str": "3,300원",
-      "price_num": 3300,
-      "free_ship": false,
-      "timestamp": 1798818888
-    },
-    {
-      "title": "[네이버](네멤) 고등어밥상 핑크라벨 500g 12,900원, 오렌지라벨 13,630원 (다양/네멤무배)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760077",
-      "source": "뽐뿌",
-      "category": "상품권/기타",
-      "price_str": "12,900원",
-      "price_num": 12900,
-      "free_ship": true,
-      "timestamp": 1798818670
-    },
-    {
-      "title": "[롯데온] 상하목장 유기농 멸균 우유 125ml 48개 (32,640원/무료)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760076",
-      "source": "뽐뿌",
-      "category": "식품/생필품",
-      "price_str": "32,640원",
-      "price_num": 32640,
-      "free_ship": true,
-      "timestamp": 1798817764
-    },
-    {
-      "title": "[지마켓] 껍질째 먹는 꿀 세척사과 5kg (16,290원/무료)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760075",
-      "source": "뽐뿌",
-      "category": "상품권/기타",
-      "price_str": "16,290원",
-      "price_num": 16290,
-      "free_ship": true,
-      "timestamp": 1798817357
-    },
-    {
-      "title": "[네이버] 비타도스 비타민C 1000mg 50정 (3,460원/무료)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760074",
-      "source": "뽐뿌",
-      "category": "식품/생필품",
-      "price_str": "3,460원",
-      "price_num": 3460,
-      "free_ship": true,
-      "timestamp": 1798817223
-    },
-    {
-      "title": "[지마켓] 훈제 점보 통닭다리 특대형 250g x 10팩 (27,450원/무료)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760073",
-      "source": "뽐뿌",
-      "category": "상품권/기타",
-      "price_str": "27,450원",
-      "price_num": 27450,
-      "free_ship": true,
-      "timestamp": 1798817219
-    },
-    {
-      "title": "[옥션] 루테인 2.0 6개월분 (15,310원/무료)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760072",
-      "source": "뽐뿌",
-      "category": "상품권/기타",
-      "price_str": "15,310원",
-      "price_num": 15310,
-      "free_ship": true,
-      "timestamp": 1798816576
-    },
-    {
-      "title": "[지마켓] 햇 대봉감 10kg 31~40과 (19,540원/무료)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760071",
-      "source": "뽐뿌",
-      "category": "상품권/기타",
-      "price_str": "19,540원",
-      "price_num": 19540,
-      "free_ship": true,
-      "timestamp": 1798816420
-    },
-    {
-      "title": "[오늘의집] 국내생산 프리미엄 리오셀 카본매트 (19,900원 / 무료)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760070",
-      "source": "뽐뿌",
-      "category": "상품권/기타",
-      "price_str": "19,900원",
-      "price_num": 19900,
-      "free_ship": true,
-      "timestamp": 1798816016
-    },
-    {
-      "title": "[지마켓] 서귀포 농장직송 제주감귤 중대과 10kg",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760069",
-      "source": "뽐뿌",
-      "category": "식품/생필품",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798816005
-    },
-    {
-      "title": "[11번가] 제주 콜라비 정품 로얄과 5kg (8,100원/무료)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760068",
-      "source": "뽐뿌",
-      "category": "식품/생필품",
-      "price_str": "8,100원",
-      "price_num": 8100,
-      "free_ship": true,
-      "timestamp": 1798815944
-    },
-    {
-      "title": "[지마켓] 골든 맥주 효모 샴푸 1000ml 2개+200ml (17,250원/무료)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760067",
-      "source": "뽐뿌",
-      "category": "식품/생필품",
-      "price_str": "17,250원",
-      "price_num": 17250,
-      "free_ship": true,
-      "timestamp": 1798815765
-    },
-    {
-      "title": "[옥션] LED 차이슨 BLDC 13단계 온도조절 드라이기(31,700원/무료)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760066",
-      "source": "뽐뿌",
-      "category": "상품권/기타",
-      "price_str": "31,700원",
-      "price_num": 31700,
-      "free_ship": true,
-      "timestamp": 1798815308
-    },
-    {
       "title": "국내핫딜 > [카카오] SNS대란템 때민듯 시원한 딜라이드일루이 샤워타월 (15,700원/무료)",
       "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573657",
       "source": "딜바다",
@@ -694,16 +784,6 @@
       "timestamp": 1798793306
     },
     {
-      "title": "국내핫딜 > [무신사] 순금 양 골드바 24K 3.75g 래플 이벤트",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573652",
-      "source": "딜바다",
-      "category": "상품권/기타",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798793261
-    },
-    {
       "title": "[카카오] SNS대란템 때민듯 시원한 딜라이드일루이 샤워타월 (15,700원/무료)",
       "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573657&page=1",
       "source": "딜바다",
@@ -734,16 +814,6 @@
       "timestamp": 1798792511
     },
     {
-      "title": "1월 1일(금) 새해 연휴 치킨 1+1, 피자 포장 40% 등 치킨 피자 버거 할인 모음",
-      "url": "https://etoland.co.kr/b/hotdeal/view/1%EC%9B%94-1%EC%9D%BC%EA%B8%88-%EC%83%88%ED%95%B4-%EC%97%B0%ED%9C%B4-%EC%B9%98%ED%82%A8-1431-%ED%94%BC%EC%9E%90-%ED%8F%AC%EC%9E%A5-40-%EB%93%B1-%EC%B9%98%ED%82%A8-%ED%94%BC%EC%9E%90-%EB%B2%84%EA%B1%B0-%ED%95%A0%EC%9D%B8-%EB%AA%A8%EC%9D%8C-9705242 \"1월 1일(금",
-      "source": "이토랜드",
-      "category": "식품/생필품",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798792446
-    },
-    {
       "title": "[쿠팡] LG전자 FHD 모니터 24MS500 (122,280원/무료)",
       "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573654&page=1",
       "source": "딜바다",
@@ -762,16 +832,6 @@
       "price_num": 4539000,
       "free_ship": true,
       "timestamp": 1798792211
-    },
-    {
-      "title": "DS 무선 오락실 게임기 20000종 HDMI 레트로 게임기 가정용 고전 게임기 64G 한국어 지원",
-      "url": "https://etoland.co.kr/b/hotdeal/view/ds-%EB%AC%B4%EC%84%A0-%EC%98%A4%EB%9D%BD%EC%8B%A4-%EA%B2%8C%EC%9E%84%EA%B8%B0-20000%EC%A2%85-hdmi-%EB%A0%88%ED%8A%B8%EB%A1%9C-%EA%B2%8C%EC%9E%84%EA%B8%B0-%EA%B0%80%EC%A0%95%EC%9A%A9-%EA%B3%A0%EC%A0%84-%EA%B2%8C%EC%9E%84%EA%B8%B0-64g-%ED%95%9C%EA%B5%AD%EC%96%B4-%EC%A7%80%EC%9B%90-9705194 \"DS 무선 오락실 게임기 20000종 HDMI 레트로 게임기 가정용 고전 게임기 64G 한국어 지원\"",
-      "source": "이토랜드",
-      "category": "상품권/기타",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": false,
-      "timestamp": 1798792206
     },
     {
       "title": "[무신사] 순금 양 골드바 24K 3.75g 래플 이벤트",
@@ -834,16 +894,6 @@
       "timestamp": 1798718048
     },
     {
-      "title": "[자사몰] 루메나 탁상용 무선 선풍기 FAN STAND 3Z (29,900원/무배)",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573648&page=1",
-      "source": "딜바다",
-      "category": "상품권/기타",
-      "price_str": "29,900원",
-      "price_num": 29900,
-      "free_ship": true,
-      "timestamp": 1798717898
-    },
-    {
       "title": "중국,일본,베트남 데이터 무제한 esim 4일 공짜",
       "url": "https://www.clien.net/service/board/jirum/19317817",
       "source": "클리앙",
@@ -862,16 +912,6 @@
       "price_num": null,
       "free_ship": true,
       "timestamp": 1798689193
-    },
-    {
-      "title": "[지플리시] 남성의류 신상 및 이월 모음전 (가격다양/3만이상무료)",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573647&page=1",
-      "source": "딜바다",
-      "category": "상품권/기타",
-      "price_str": "",
-      "price_num": null,
-      "free_ship": true,
-      "timestamp": 1798688908
     },
     {
       "title": "[에픽] Another Crabs Treasure 무료",
